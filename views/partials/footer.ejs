@@ -1,0 +1,84 @@
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <section class="footer__brand">
+        <a class="brand brand--footer" href="/" aria-label="HEYA PNG TalentCore home">
+          <img class="brand__full-logo" src="/imgs/heya-talentcore-logo.png?v=20260501" alt="HEYA PNG TalentCore - Talents and Workforce Solutions" width="720" height="481" />
+        </a>
+        <p>A PNG-focused job advertising and workforce solutions platform connecting employers with qualified, job-ready talent across key industries.</p>
+      </section>
+
+      <section>
+        <h2 class="footer__heading">Links</h2>
+        <ul class="footer__list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/packages">Packages</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/advertise">Advertise a Vacancy</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="footer__heading">Contact</h2>
+        <ul class="footer__list">
+          <li><a href="mailto:hyako212@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> hyako212@gmail.com</a></li>
+          <li><a href="tel:+67571555038"><i class="fa-solid fa-phone" aria-hidden="true"></i> 71555038</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Port Moresby, Papua New Guinea</li>
+        </ul>
+        <div class="footer__socials" aria-label="Social links">
+          <!-- TODO: Replace # with the official CoreTalent PNG Facebook URL. -->
+          <a class="footer__social-link" href="#" aria-label="CoreTalent PNG Facebook">
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+          </a>
+          <!-- TODO: Replace # with the official CoreTalent PNG LinkedIn URL. -->
+          <a class="footer__social-link" href="#" aria-label="CoreTalent PNG LinkedIn">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a class="footer__social-link" href="mailto:hyako212@gmail.com" aria-label="Email CoreTalent PNG">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <div class="container footer__bottom">
+      <small>&copy; <%= new Date().getFullYear() %> CoreTalent PNG by HEYA Limited. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- Chatbot UI -->
+  <div id="chatbot-container" class="chatbot-container">
+    <div id="chatbot-window" class="chatbot-window hidden" aria-hidden="true">
+      <header class="chatbot-header">
+        <canvas id="chatbotHeaderCanvas" class="wireframe-canvas" aria-hidden="true"></canvas>
+        <div class="chatbot-header__left">
+          <div class="chatbot-logo-box">
+            <img src="/imgs/heya-talentcore-icon.png" alt="Logo" width="24" height="24">
+          </div>
+          <div class="chatbot-header__info">
+            <span class="chatbot-title">ChatBot Assistant</span>
+            <span class="chatbot-status">powered by RoxanneAI free trial mode</span>
+          </div>
+        </div>
+        <button id="chatbot-close" class="chatbot-close" aria-label="Close Chat">&times;</button>
+      </header>
+      <div id="chatbot-messages" class="chatbot-messages">
+        <!-- Messages will appear here -->
+      </div>
+      <footer class="chatbot-input-bar">
+        <input type="text" id="chatbot-input" placeholder="Type a message..." aria-label="Chat input">
+        <button id="chatbot-send" class="chatbot-send">Send</button>
+      </footer>
+    </div>
+    <button id="chatbot-toggle" class="chatbot-toggle" aria-label="Toggle Chatbot">
+      <img src="/imgs/heya-talentcore-icon.png" alt="Glondia Assistant" width="32" height="32">
+    </button>
+  </div>
+
+  <script>
+    window.CHATBOT_CONFIG = <%- JSON.stringify(chatbotConfig) %>;
+  </script>
+  <script src="/site.js" defer></script>
+</body>
+</html>
